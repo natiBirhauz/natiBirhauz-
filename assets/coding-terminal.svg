@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Nati's animated AI coding terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#11131a"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <style>
+      .code {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13.5px;
+      }
+      .hdr {
+        font-family: 'JetBrains Mono', ui-monospace, monospace;
+        font-size: 12px;
+      }
+      .l1 { opacity: 0; animation: fadeLine 12s ease-in-out 0.2s infinite; }
+      .l2 { opacity: 0; animation: fadeLine 12s ease-in-out 0.9s infinite; }
+      .l3 { opacity: 0; animation: fadeLine 12s ease-in-out 1.6s infinite; }
+      .l4 { opacity: 0; animation: fadeLine 12s ease-in-out 2.3s infinite; }
+      .l5 { opacity: 0; animation: fadeLine 12s ease-in-out 3.0s infinite; }
+      .l6 { opacity: 0; animation: fadeLine 12s ease-in-out 3.7s infinite; }
+      .l7 { opacity: 0; animation: fadeLine 12s ease-in-out 4.4s infinite; }
+      .l8 { opacity: 0; animation: fadeLine 12s ease-in-out 5.1s infinite; }
+      .l9 { opacity: 0; animation: fadeLine 12s ease-in-out 5.8s infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+
+      .n1 { animation: nodeGlow 2.6s ease-in-out 0.0s infinite; }
+      .n2 { animation: nodeGlow 2.6s ease-in-out 0.5s infinite; }
+      .n3 { animation: nodeGlow 2.6s ease-in-out 1.0s infinite; }
+      .n4 { animation: nodeGlow 2.6s ease-in-out 1.5s infinite; }
+      .n5 { animation: nodeGlow 2.6s ease-in-out 2.0s infinite; }
+
+      .edge-pulse {
+        stroke-dasharray: 6 6;
+        animation: dashFlow 2.2s linear infinite;
+      }
+      .edge-pulse-slow {
+        stroke-dasharray: 4 8;
+        animation: dashFlow 3.4s linear infinite;
+      }
+      .bar-anim {
+        animation: barGrow 4s ease-in-out infinite alternate;
+      }
+
+      @keyframes fadeLine {
+        0% { opacity: 0; }
+        6% { opacity: 1; }
+        88% { opacity: 1; }
+        96%, 100% { opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes nodeGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes barGrow {
+        0% { width: 110px; }
+        50% { width: 162px; }
+        100% { width: 145px; }
+      }
+    </style>
+  </defs>
+
+  <!-- Main Window Container -->
+  <rect x="2" y="2" width="916" height="326" rx="16" fill="url(#termBg)" stroke="url(#frameGrad)" stroke-width="1.5"/>
+
+  <!-- Top macOS-style Titlebar -->
+  <path d="M2,18 Q2,2 18,2 L902,2 Q918,2 918,18 L918,40 L2,40 Z" fill="#18181b"/>
+  <line x1="2" y1="40" x2="918" y2="40" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="24" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="21" r="6" fill="#10b981"/>
+  <text x="460" y="25" text-anchor="middle" class="hdr" fill="#71717a">nati@ai-lab: ~/portfolio — zsh (NATI-BOT runtime)</text>
+
+  <!-- Vertical Split Line -->
+  <line x1="650" y1="40" x2="650" y2="328" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Left Pane: Animated Coding Terminal -->
+  <g transform="translate(24, 68)">
+    <text x="0" y="0" class="code l1">
+      <tspan fill="#10b981">➜</tspan>
+      <tspan fill="#06b6d4"> ~/ai-lab</tspan>
+      <tspan fill="#a1a1aa"> $ </tspan>
+      <tspan fill="#f4f4f5">python nati_profile.py --tone=casual</tspan>
+    </text>
+
+    <text x="0" y="28" class="code l2">
+      <tspan fill="#34d399">⚡ Booting NATI-BOT</tspan>
+      <tspan fill="#71717a"> [LangGraph • PyTorch • Next.js]</tspan>
+    </text>
+
+    <text x="0" y="58" class="code l3">
+      <tspan fill="#a855f7">const</tspan>
+      <tspan fill="#f4f4f5"> nati = {</tspan>
+    </text>
+
+    <text x="16" y="84" class="code l4">
+      <tspan fill="#22d3ee">basedIn</tspan><tspan fill="#71717a">: </tspan>
+      <tspan fill="#fde047">"Netanya, Israel 🇮🇱"</tspan><tspan fill="#71717a">,</tspan>
+    </text>
+
+    <text x="16" y="110" class="code l5">
+      <tspan fill="#22d3ee">building</tspan><tspan fill="#71717a">: </tspan>
+      <tspan fill="#34d399">["AI Agents", "RAG Pipelines", "Full-Stack Apps"]</tspan><tspan fill="#71717a">,</tspan>
+    </text>
+
+    <text x="16" y="136" class="code l6">
+      <tspan fill="#22d3ee">degree</tspan><tspan fill="#71717a">: </tspan>
+      <tspan fill="#fde047">"M.Sc. Software Engineering (A.I. Focus)"</tspan><tspan fill="#71717a">,</tspan>
+    </text>
+
+    <text x="16" y="162" class="code l7">
+      <tspan fill="#22d3ee">speaks</tspan><tspan fill="#71717a">: </tspan>
+      <tspan fill="#c084fc">["Hebrew", "Russian", "English", "Python", "C++"]</tspan><tspan fill="#71717a">,</tspan>
+    </text>
+
+    <text x="16" y="188" class="code l8">
+      <tspan fill="#22d3ee">offDuty</tspan><tspan fill="#71717a">: </tspan>
+      <tspan fill="#fb923c">["PC/PS5 Gaming 🎮", "Astrophysics 🪐", "Cooking 🍳"]</tspan>
+    </text>
+
+    <text x="0" y="214" class="code l9">
+      <tspan fill="#f4f4f5">};</tspan>
+      <tspan fill="#71717a"> // always down to build something cool</tspan>
+    </text>
+
+    <!-- Live Prompt Cursor -->
+    <text x="0" y="242" class="code">
+      <tspan fill="#10b981">➜</tspan>
+      <tspan fill="#06b6d4"> ~/ai-lab</tspan>
+      <tspan fill="#a1a1aa"> $ </tspan>
+    </text>
+    <rect x="134" y="229" width="9" height="16" rx="2" fill="#10b981" class="cursor"/>
+  </g>
+
+  <!-- Right Pane: Live Neural Graph Telemetry -->
+  <g transform="translate(672, 62)">
+    <text x="0" y="6" class="hdr" fill="#34d399" font-weight="600">NEURAL PIPELINE // LIVE</text>
+    <text x="0" y="23" class="hdr" fill="#71717a">LANGGRAPH • RAG • CUDA</text>
+
+    <!-- Connections -->
+    <g fill="none" stroke-width="1.5">
+      <!-- Input -> Hidden -->
+      <line x1="30" y1="68" x2="112" y2="56" stroke="#10b981" stroke-opacity="0.55" class="edge-pulse"/>
+      <line x1="30" y1="68" x2="112" y2="110" stroke="#06b6d4" stroke-opacity="0.45" class="edge-pulse-slow"/>
+      <line x1="30" y1="126" x2="112" y2="56" stroke="#14b8a6" stroke-opacity="0.4" class="edge-pulse-slow"/>
+      <line x1="30" y1="126" x2="112" y2="110" stroke="#10b981" stroke-opacity="0.6" class="edge-pulse"/>
+      <line x1="30" y1="126" x2="112" y2="164" stroke="#8b5cf6" stroke-opacity="0.5" class="edge-pulse"/>
+      <line x1="30" y1="180" x2="112" y2="110" stroke="#06b6d4" stroke-opacity="0.45" class="edge-pulse"/>
+      <line x1="30" y1="180" x2="112" y2="164" stroke="#8b5cf6" stroke-opacity="0.6" class="edge-pulse-slow"/>
+      <!-- Hidden -> Output -->
+      <line x1="112" y1="56" x2="196" y2="86" stroke="#06b6d4" stroke-opacity="0.6" class="edge-pulse"/>
+      <line x1="112" y1="110" x2="196" y2="86" stroke="#10b981" stroke-opacity="0.65" class="edge-pulse-slow"/>
+      <line x1="112" y1="110" x2="196" y2="146" stroke="#8b5cf6" stroke-opacity="0.6" class="edge-pulse"/>
+      <line x1="112" y1="164" x2="196" y2="146" stroke="#ec4899" stroke-opacity="0.55" class="edge-pulse-slow"/>
+    </g>
+
+    <!-- Layer 1 Nodes -->
+    <circle cx="30" cy="68" r="8" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="1.8" class="n1"/>
+    <circle cx="30" cy="126" r="8" fill="#14b8a6" fill-opacity="0.22" stroke="#14b8a6" stroke-width="1.8" class="n2"/>
+    <circle cx="30" cy="180" r="8" fill="#06b6d4" fill-opacity="0.22" stroke="#06b6d4" stroke-width="1.8" class="n3"/>
+
+    <!-- Layer 2 Nodes -->
+    <circle cx="112" cy="56" r="9" fill="#06b6d4" fill-opacity="0.25" stroke="#22d3ee" stroke-width="1.8" class="n2"/>
+    <circle cx="112" cy="110" r="10" fill="#10b981" fill-opacity="0.3" stroke="#34d399" stroke-width="2" class="n4"/>
+    <circle cx="112" cy="164" r="9" fill="#8b5cf6" fill-opacity="0.25" stroke="#a855f7" stroke-width="1.8" class="n1"/>
+
+    <!-- Output Nodes -->
+    <circle cx="196" cy="86" r="10" fill="#06b6d4" fill-opacity="0.28" stroke="#38bdf8" stroke-width="2" class="n5"/>
+    <circle cx="196" cy="146" r="10" fill="#8b5cf6" fill-opacity="0.28" stroke="#c084fc" stroke-width="2" class="n3"/>
+
+    <!-- Mini Telemetry Progress Bar -->
+    <text x="0" y="220" class="hdr" fill="#a1a1aa">CAFFEINE → CODE EFFICIENCY</text>
+    <rect x="0" y="230" width="220" height="8" rx="4" fill="#27272a"/>
+    <rect x="0" y="230" width="160" height="8" rx="4" fill="url(#barGrad)" class="bar-anim"/>
+    <text x="0" y="253" class="hdr" fill="#34d399">STATUS: READY TO SHIP 🚀</text>
+  </g>
+</svg>
