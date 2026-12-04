@@ -72,9 +72,9 @@ Off the keyboard, you'll probably find me gaming on PC/PS5, geeking out over ast
 <div align="center">
   <img src="./assets/section-stats.svg" alt="03 GitHub Stats" width="100%" />
   <br/><br/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=natiBirhauz&show_icons=true&bg_color=09090b&title_color=10b981&icon_color=06b6d4&text_color=e4e4e7&border_color=10b981&border_radius=14" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=natiBirhauz&show_icons=true&bg_color=09090b&title_color=10b981&icon_color=06b6d4&text_color=e4e4e7&border_color=10b981&border_radius=14" alt="GitHub Stats" />
   &nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=natiBirhauz&layout=compact&bg_color=09090b&title_color=8b5cf6&text_color=e4e4e7&border_color=8b5cf6&border_radius=14" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=natiBirhauz&layout=compact&bg_color=09090b&title_color=8b5cf6&text_color=e4e4e7&border_color=8b5cf6&border_radius=14" alt="Top Languages" />
 </div>
 
 <br/>
